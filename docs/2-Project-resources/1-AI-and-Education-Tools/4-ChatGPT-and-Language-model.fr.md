@@ -84,6 +84,22 @@ Synopsis : Les modèles de langage comme ChatGPT ou Gemini sont capables de réa
 
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/gUn79szTWw0?si=Aj48UR4Qyn28x0nT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
 
+### Episode#8 : Adapter un modèle de langage au monde réel : l'ancrage des agents LLMs
+
+**" Adapter un modèle de langage au monde réel : l’ancrage des agents LLMs "**
+Synopsis : La plupart des utilisations des modèles de langage aujourd’hui se font au travers d’une conversation avec l’utilisateur. Cette vidéo s’intéresse à la possibilité d’employer ces modèles en tant qu’agent autonome capables de résoudre une tâche donnée.
+On étudie plus particulièrement le problème de l’ancrage, qui se résume à adapter les connaissances théoriques et livresques d’un modèle de langage au monde réel, afin qu’il puisse s’en servir en pratique.
+
+
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/yS5oZH0YWLs?si=ES0h3UYUr16XPTy1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
+
+### Episode#9 : Comment les LLMs influencent et manipulent leurs utilisateurs ? MAI 2026
+
+**" Comment les LLMs peuvent manipuler les organisateurs "**
+Synopsis : Les modèles de langage (LLM) ont une forte tendance à acquiescer et ne jamais contredire l’utilisateur. Couplé au biais de confirmation souvent présent chez les humains, cela entraîne une certaine influence des LLMs sur leur utilisateur sans que celui-ci ne s’en rende compte. D’autres facteurs viennent s’ajouter à cela, comme le pouvoir de persuasion de ces outils, et le fait que les humains peuvent facilement s’auto-convaincre de la véracité d’une réponse écrite.
+
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/I7ALWmBAznI?si=Em4OTBSQmjHixqHU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></center>
+
 
 Cette série vidéo est en licence Creative Commons CC-BY. Les vidéos peuvent être réutilisées librement par tout le monde et pour des usages variés: dans ce cas, merci d’inclure la citation et le lien suivants:
 Torres-Leguet, A., Romac, C., Carta, T., Oudeyer, P-Y. (2023) ChatGPT en 5mn: une série pédagogique pour le grand public, CC-BY, [https://developmentalsystems.org/chatgpt_5_minutes/fr/](https://developmentalsystems.org/chatgpt_5_minutes/fr/) 
@@ -95,3 +111,10 @@ Deux publications du Ministère de l’éducation nationale et du Pôle d’expe
 - 1- [Intelligence artificielle et éducation, Apports de la recherche et enjeux pour les politiques publiques](https://edunumrech.hypotheses.org/files/2023/05/MEN_DNE_brochure_IA_WEB.pdf){:target="_blank"}
 - 2- [ChatGPT ou la percée des modèles d’IA conversationnels](https://www.peren.gouv.fr/rapports/2023-04-06_Eclairage%20sur_CHATGPT_FR.pdf){:target="_blank"}
 - 3- [Enseigner et apprendre à l’ère de l’IA](https://edunumrech.hypotheses.org/9593)
+
+## 3 - Le cadre de maîtrise de l’Intelligence Artificielle (IA) pour l’enseignement primaire et secondaire : Donner aux apprenants les moyens de s’épanouir à l’ère de l’IA - JUIN 2026
+Selon les mots de Thierry Viévielle, chercheurs neurosciences computationnelles à Inria et membre de l'équipe pédagogique du MOOC AI4T : « Comprendre l’intelligence artificielle ne se résume pas à la technologie ; il s’agit de comprendre en quoi notre façon de penser, en tant qu’êtres humains, diffère lorsque nous utilisons ces outils révolutionnaires. L’IA est aujourd’hui un outil mécanique d’une efficacité remarquable, et nous devons donner aux apprenants les moyens d’évaluer ces outils de manière critique afin de façonner au mieux notre réflexion lorsque nous les utilisons. »
+C'est pour répondre à ce besoin, qu'il a contribué à la rédaction de ce Cadre de maitrise de l'IA - Cadre AILit - une initiatice conjointe del'Union Européenne et l'OCDE. Son développement a également bénéficié du soutien de CodeAI (anciennement Code.org) et d’experts internationaux de premier plan.
+- 3- [Enseigner et apprendre à l’ère de l’IA](https://edunumrech.hypotheses.org/9593)
+Ce cadre de maitrise est téléchargeable en français sur le site dédié : [aliteracyframework.org] (https://ailiteracyframework.org/pdfs/framework_pdf/AILF_fr.pdf)
+Un [cadre intéractif](https://ailiteracyframework.org/fr/cadre-interactif-ailit/) permet d'identifier les compétencs adaptées aux différenst contextes.
